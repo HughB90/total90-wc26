@@ -6,7 +6,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Total90 WC26 — World Cup 2026 Hub',
-  description: 'Your World Cup 2026 command center — live news, S³ player ratings, bracket challenge & live scores. Powered by Total90 Intelligence.',
+  description: 'Your World Cup 2026 command center — live news, S³ player ratings, bracket challenge & live scores. Powered by OPTA and TOTAL90 Intelligence.',
   icons: {
     icon: [
       { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Total90 WC26 — World Cup 2026 Hub',
-    description: 'Live news, S³ player ratings, bracket challenge & scores. Powered by Total90 Intelligence.',
+    description: 'Live news, S³ player ratings, bracket challenge & scores. Powered by OPTA and TOTAL90 Intelligence.',
     url: 'https://wc26.total90.com',
     siteName: 'Total90 WC26',
     images: [
@@ -205,6 +205,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           data-testid="nike-disclaimer"
           style={{ padding: '1.25rem 1rem', textAlign: 'center', color: '#6B7AA8', fontSize: '0.7rem', lineHeight: 1.5, position: 'relative' }}
         >
+          <div style={{ color: '#8899CC', fontWeight: 600, letterSpacing: '0.04em', marginBottom: '0.35rem' }}>Powered by OPTA and TOTAL90 Intelligence</div>
           Total90, LLC is not affiliated with, sponsored by, endorsed by, licensed by, or associated with Nike, Inc.
         </footer>
       <Analytics />

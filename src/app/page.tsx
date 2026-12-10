@@ -135,7 +135,7 @@ export default function HomePage() {
           </p>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', backgroundColor: 'rgba(0,230,118,0.08)', border: '1px solid rgba(0,230,118,0.2)', borderRadius: '2rem', padding: '0.3rem 0.875rem' }}>
             <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#00E676', display: 'inline-block' }} />
-            <span style={{ color: '#00E676', fontSize: '0.75rem', fontWeight: 600 }}>Powered by Total90 Intelligence</span>
+            <span style={{ color: '#00E676', fontSize: '0.75rem', fontWeight: 600 }}>Powered by OPTA and TOTAL90 Intelligence</span>
           </div>
         </div>
 
